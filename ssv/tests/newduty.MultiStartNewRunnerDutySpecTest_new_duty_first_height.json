@@ -305,7 +305,7 @@
       "OutputMessages": [
         {
           "Type": 1,
-          "Slot": "12",
+          "Slot": "0",
           "Messages": [
             {
               "PartialSignature": "aa62d5b1a894bd4e9b8cb6ec4a83cbc38093351f6579e7dbbbb6cbc388f5ad86f110cd999e733f88e46cb4dac661e9e80a4ad2331449399501051b992a8a5b58bfbe83bd7b4b2003cf733717d70c8cb40ff2fd73bcc082d12071fe369f3e99b4",
