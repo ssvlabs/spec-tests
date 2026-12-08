@@ -1,0 +1,56 @@
+{
+  "Name": "create round change different identifier",
+  "Type": "Message creation: validation of consensus message construction and encoding",
+  "Documentation": "Test creating a round change message that was previously prepared, where the prepare container holds a quorum of prepare messages whose identifier and message ID belong to another instance, resulting in an unjustified round change.",
+  "Value": "73bfbd3311c8077c59c116cad383be8a1d958cc62c69d85dcb86c4796ceadf86",
+  "StateValue": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAw==",
+  "Round": 1,
+  "RoundChangeJustifications": null,
+  "PrepareJustifications": [
+    {
+      "Signatures": [
+        "pH52RSYrLD7h5+4kNDql1bLtEaqm9zS4AlccNxP6kiAXaeLQZtO3wfeirnUTPt2R0DWawffa3lSlztRdxtaltshaQ0rkbAOrEQZNiYVmaBGl1MR+mgzOaJugYd6cMoRGciuim0yxltjjvEfvd3Cd5kPp/WDP9TIpkAiMVyXf3VWQODzqUNAxnlpg2UhHhkI4ae17DTT9LQnNSnB1aTrpua+jTnIXRN/SE+XFG4LqQbpD/2xEnRzcXtbE5vAvh9HhQbvarh8uno5MO1uQdi3MmMrjCVev4wIZ6l0YuViFZuyzAjH2nfGYn2Yy08PBrl4SOM2YxBJMlNzhYhQ1Bub4MA=="
+      ],
+      "OperatorIDs": [
+        1
+      ],
+      "SSVMessage": {
+        "MsgType": 0,
+        "MsgID": "000003010600000000000000000000000000000000000000cf97adeedb59e05bfd73a2b4c2a8885708c4f4f70c84c64b27120e72ab733b72",
+        "Data": "AQAAAAAAAAAAAAAAAAAAAAEAAAAAAAAATAAAAHO/vTMRyAd8WcEWytODvoodlYzGLGnYXcuGxHls6t+GAAAAAAAAAACEAAAAhAAAAAAAAwEGAAAAAAAAAAAAAAAAAAAAAAAAAM+Xre7bWeBb/XOitMKoiFcIxPT3DITGSycSDnKrczty"
+      },
+      "FullData": null
+    },
+    {
+      "Signatures": [
+        "JX75vLBW7Ok5oCL3MoGO0JANXagkzDVCtSG1jL0pN4qP/W0H4QXSg2tjvVceKBckqc6PGTS7MVFhI6JBTnd09eRLDv1dPm4bBcx/OG6T58mFRxqgpUzZXFILCdyTQzQvUTbQAEmGNosJjpB3r7iNvhMzUMiWYAZQjWme7TjWs7de7jy6CzGYLxxpsT4I7M8k1mqhNksTc2C/aQTp+qtFvVp6UJmtHzhlCRWEpLQNdkhQX/exCNoLpCnAtuith747GXAbPNGZTWyQN/BgN6CLfXm4yVNMlD7I9MJahRxwFQKxl5ceeqmUp1B8VfJZsdP/6PJwSrFqtrg5YMorFoY5iA=="
+      ],
+      "OperatorIDs": [
+        2
+      ],
+      "SSVMessage": {
+        "MsgType": 0,
+        "MsgID": "000003010600000000000000000000000000000000000000cf97adeedb59e05bfd73a2b4c2a8885708c4f4f70c84c64b27120e72ab733b72",
+        "Data": "AQAAAAAAAAAAAAAAAAAAAAEAAAAAAAAATAAAAHO/vTMRyAd8WcEWytODvoodlYzGLGnYXcuGxHls6t+GAAAAAAAAAACEAAAAhAAAAAAAAwEGAAAAAAAAAAAAAAAAAAAAAAAAAM+Xre7bWeBb/XOitMKoiFcIxPT3DITGSycSDnKrczty"
+      },
+      "FullData": null
+    },
+    {
+      "Signatures": [
+        "CtvHOk9E14DuwsIjGEmtesFbik4tGleZnjfbeB39dzT2j9zyuXPavR5MepzxpsfOGYeTK/KiTiuWoPFydo2DSCMenlvpECxDd6LUW8RaUo8k/Q53eabCJdvyznDFW7NkO3DPlYn7ZbsD36dQQr/YYMq6Xmp2qk/xAq/MGPbzw9XnOK8kj9EvycEl852G+O1Ht0MiKBIgaAB1/FJ7EfQu4S31pYB77zEtGrj0EbhflnbwA84LuIcfRf9EA0/VL9dunWdn3gB7p/lV9HkE7mdN3Cr9JE7qSD9dFw41AwpIf2ySLMTVzZ38no7BSyQSsPZo94W3e0KwL+FiNNOw+QlT4A=="
+      ],
+      "OperatorIDs": [
+        3
+      ],
+      "SSVMessage": {
+        "MsgType": 0,
+        "MsgID": "000003010600000000000000000000000000000000000000cf97adeedb59e05bfd73a2b4c2a8885708c4f4f70c84c64b27120e72ab733b72",
+        "Data": "AQAAAAAAAAAAAAAAAAAAAAEAAAAAAAAATAAAAHO/vTMRyAd8WcEWytODvoodlYzGLGnYXcuGxHls6t+GAAAAAAAAAACEAAAAhAAAAAAAAwEGAAAAAAAAAAAAAAAAAAAAAAAAAM+Xre7bWeBb/XOitMKoiFcIxPT3DITGSycSDnKrczty"
+      },
+      "FullData": null
+    }
+  ],
+  "CreateType": "CreateRoundChange",
+  "ExpectedRoot": "d393bc19e7c444b0db6b30be1d64244d414c140fb40259db39d0c8d81d12f846",
+  "ExpectedErrorCode": 0
+}
