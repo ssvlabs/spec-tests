@@ -1,0 +1,138 @@
+{
+  "Name": "proposer preferences retained diverging partial dropped",
+  "Runner": {
+    "BaseRunner": {
+      "State": null,
+      "Share": {
+        "1": {
+          "Committee": [
+            {
+              "SharePubKey": "l9lKgR1kSTYFKp0tSs1kcYl0z2eNvv0mcyTI6fjnA0pKa32HeeJ6AZU4w8Qlw+Xn",
+              "Signer": 1
+            },
+            {
+              "SharePubKey": "przr4wl9dBcbQMcSoDHOsDcds9PEAs8s5pG5Eg87q3XU1W36DzdZFUSZm/GMU1Pt",
+              "Signer": 2
+            },
+            {
+              "SharePubKey": "gJDgt2ZqRezF1O90GKyZ8J5sskQCn+pqCn/Mvp7gi8U53g36Zr5rq8hJPdmd0amN",
+              "Signer": 3
+            },
+            {
+              "SharePubKey": "p8CidrcKXuM5XH1tJlXtYFKKolLU0h7KX8xSI+UMxCvRaLKAq3q1MXNU3d/PPfnk",
+              "Signer": 4
+            }
+          ],
+          "DomainType": [
+            0,
+            0,
+            3,
+            1
+          ],
+          "FeeRecipientAddress": "535953b5a6040074948cf185eaa7d2abbd66808f",
+          "Graffiti": "AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+          "SharePubKey": "l9lKgR1kSTYFKp0tSs1kcYl0z2eNvv0mcyTI6fjnA0pKa32HeeJ6AZU4w8Qlw+Xn",
+          "ValidatorIndex": "1",
+          "ValidatorPubKey": "8e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0"
+        }
+      },
+      "QBFTController": null,
+      "BeaconNetwork": "now_test_network",
+      "RunnerRoleType": 8
+    },
+    "BySlot": {},
+    "BuilderEntries": null
+  },
+  "PreDutyMessages": [
+    {
+      "Signatures": [
+        "Ln5rnJI3BtYD8e2QywYGbb7HBODeMbEWFtqL0Ov9G1kzszJWM0wbgp71IivEjf3/0wfckMHfqFZYlWaEaKiJS+p6HWD0UClak0k7giS6RKFn+fL3AGgA3kEO/RZyweKb7qnLGXuXmhDfZAy4dS+7zC4wV+VIVtPxGku5c1VQ6Ml2JXI8w5c3WFI1v9hd4u6p6VKRA5w4ayNlU+FwB7X9W7wiDX/HRk4QkQk40bS6HTUzCB1+KkNym/dtfViKLLu+C+FiVDE/JDcBgEFQc6i9caIiQTj8yrBY09MrF4ZZNJWTGATljZ+DFmxIu0eeTR2dNlf/JDpf6vUQUkEu+/k2lw=="
+      ],
+      "OperatorIDs": [
+        2
+      ],
+      "SSVMessage": {
+        "MsgType": 1,
+        "MsgID": "00000301080000008e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0",
+        "Data": "CAAAAAAAAAAMEnoAAAAAABQAAACT2XATAAzHvgEOfqutVRv+XxvtsWHqyvHIl/Mt66haYXC2I38VwvYAB1/uvYcMmkoAIwVa7MeTQ6Unu5mE3PiUJM0kUdaXlN5yuA0B2/ztg9+eAPyxvZT1G5f485eODbQaZvVy8ZGEvB7mLVTSUpnfVjiumuczmPkvoUAwY06v7QIAAAAAAAAAAQAAAAAAAAA="
+      },
+      "FullData": null
+    },
+    {
+      "Signatures": [
+        "oYx0frJLgcBTX6hMThDJt60f+f/8LxBz/DjiIZgWX+a2NPiTmGpbv3B3S79zZyTNODP5shL9AEQrpz7hQZvXWimlddlVpsYN+aoS5uym5yn9PvHTWngxRW0bbOF6pb/KcgUzWDmTWsdKf7ZyIgyAlt0OG0ZCeTXf8lcZkIA0/LSTwrnvkXOwugfvNL5VllkpOgKadbCPo35svLjBo3pW2NspepCo1nVpORwe+nX0SqgFgTCcV8yDy+8OIOP1PdE9kNeWOeIX1cdH44sq5a0AmepD8mOQpIWWpXKW/ZpA86VpyqzOEJQlm7ic+WftfZrr01sWxuDHun/+dNN0OtFZBg=="
+      ],
+      "OperatorIDs": [
+        3
+      ],
+      "SSVMessage": {
+        "MsgType": 1,
+        "MsgID": "00000301080000008e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0",
+        "Data": "CAAAAAAAAAAMEnoAAAAAABQAAACvGYp9QF/7uQMIcTdvKqbntxobSltadw6rQnZd5FF5h32w+SHcBDMgJV3OSu83TaMPQ0rokxsuqfartom0Mk5wemhkk4FZWct5WaOvB3sr1fG7xTJXjMeM4eqHSMxqRjBs50Fu1mi77YoEUonVdqPl/aHXZWemWVY8Cj7JXUdAFAMAAAAAAAAAAQAAAAAAAAA="
+      },
+      "FullData": null
+    },
+    {
+      "Signatures": [
+        "en3Bg3t2c0ZSdoW62Ti2SpIIiD6D61bdGwNkuUBs+P+FTTHPGwIMpTl4AG6HnvH/SehecKjOZg0vNIKx2GYRSEA0GA4iY1zT7qQe//tqpwpNNMoqvqXXQq4cY1Fl8zdu5wzQofnuHHvFWqQ7Fx+h8FnCAdJXyhGVVRvdybbtVbIq47sG6J/KpYGdtfzJMr2JEFW+vtZGdBT09Z1rJAo9yUioLwVdbehxP+FntRTABTvj+L8Mrf4aIOzu7KmxbAlgDjs68DJgdafuqRpAapp+1yvxmOzGfAelUHsQ6y22khQw4yoEiRd/yquLGQvCOecMdTQ27ZM0uawXEEmhNT9fDw=="
+      ],
+      "OperatorIDs": [
+        4
+      ],
+      "SSVMessage": {
+        "MsgType": 1,
+        "MsgID": "00000301080000008e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0",
+        "Data": "CAAAAAAAAAAMEnoAAAAAABQAAACJzkZigrMP8NEnbQaZM4SGLjnlno4BGQyKVbk63CSTL0fxESGrexxa8zdOvfGA970HLzuj7F+wlnR0LoN+hCHYbvV2XPuy2wP1HERhxKj5DHW+S6F63PchgTuxpYBVLgVs50Fu1mi77YoEUonVdqPl/aHXZWemWVY8Cj7JXUdAFAQAAAAAAAAAAQAAAAAAAAA="
+      },
+      "FullData": null
+    }
+  ],
+  "Messages": [
+    {
+      "Signatures": [
+        "L/Aym5PvLWLREDJ8+2CxgNCQNXFtIljTMUY4JWCeeRY8dp+hXcdyIllkOFg6tZaduyxKsFYg6IJp9ztguv9v0ddAA7Yjv+Qo157pLiXwgiTH07OkgDCMtpdtGpp23CPwndscL+WS+tlJy8YCqm+KyAcnZXU0c0ARqSdBTb1732yaTL7fX/9J9VhfKcrxRaaoRDtP9DiNuQqn8f5zIHUUD1fp6Q5gwgBfAtEJYB1WxuWf61QESLBK8NR1JqV33+0Z3kBhE60P2CDfBTQ7wBydXV4J+G8JDhCdZg0Isa6Q0Q3uq7SpUVcCYb5kufi1yLc5BGQMbqPTxrSiAr1PpE38Ew=="
+      ],
+      "OperatorIDs": [
+        1
+      ],
+      "SSVMessage": {
+        "MsgType": 1,
+        "MsgID": "00000301080000008e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0",
+        "Data": "CAAAAAAAAAAMEnoAAAAAABQAAACZVFnCeBvY1Mku0/C62Co+llg3vuntnE2gcF9yt7LeMWsMQFNw40ID6REqHP+sXWYMBVJngVoRPgnd3vv1NBk9OeebvwWhV03bjssVEwfFsaKxV/L8qrYIUisAZSWp4oBs50Fu1mi77YoEUonVdqPl/aHXZWemWVY8Cj7JXUdAFAEAAAAAAAAAAQAAAAAAAAA="
+      },
+      "FullData": null
+    }
+  ],
+  "DecidedSlashable": false,
+  "PostDutyRunnerStateRoot": "",
+  "OutputMessages": [
+    {
+      "Type": 8,
+      "Slot": "8000012",
+      "Messages": [
+        {
+          "PartialSignature": "995459c2781bd8d4c92ed3f0bad82a3e965837bee9ed9c4da0705f72b7b2de316b0c405370e34203e9112a1cffac5d660c055267815a113e09dddefbf534193d39e79bbf05a1574ddb8ecb151307c5b1a2b157f2fcaab608522b006525a9e280",
+          "Signer": 1,
+          "SigningRoot": "6ce7416ed668bbed8a045289d576a3e5fda1d76567a659563c0a3ec95d474014",
+          "ValidatorIndex": "1"
+        }
+      ]
+    }
+  ],
+  "BeaconBroadcastedRoots": [
+    "b0309777b9479b4d20e1a988ebdd6116398906a0d7e23dff8a94e4b483735055"
+  ],
+  "DontStartDuty": false,
+  "ExpectedErrorCode": 0,
+  "ValidatorDuty": {
+    "Type": 8,
+    "PubKey": "0x8e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0",
+    "Slot": "8000012",
+    "ValidatorIndex": "1",
+    "CommitteeIndex": 0,
+    "CommitteeLength": 0,
+    "CommitteesAtSlot": 0,
+    "ValidatorCommitteeIndex": 0,
+    "ValidatorSyncCommitteeIndices": null
+  }
+}
