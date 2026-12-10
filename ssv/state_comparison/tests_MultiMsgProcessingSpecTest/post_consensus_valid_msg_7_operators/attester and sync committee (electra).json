@@ -107,8 +107,8 @@
             "ValidatorCommitteeIndex": 11,
             "ValidatorSyncCommitteeIndices": [
               0,
-              129,
-              257
+              1,
+              2
             ]
           }
         ]

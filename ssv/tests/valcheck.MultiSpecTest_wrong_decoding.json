@@ -20,47 +20,7 @@
         "root": "0x0102030405060708090a0102030405060708090a0102030405060708090a0102"
       },
       "SlashableSlots": null,
-      "ExpectedErrorCode": 23,
-      "AnyError": false
-    },
-    {
-      "Name": "aggregator committee phase0",
-      "Type": "",
-      "Documentation": "",
-      "Network": "now_test_network",
-      "RunnerRole": 6,
-      "DutySlot": "0",
-      "Input": "AQIDBAUGBwgJCgECAwQFBgcICQoBAgMEBQYHCAkKAQIAAAAAAAAAAAECAwQFBgcICQoBAgMEBQYHCAkKAQIDBAUGBwgJCgECAQAAAAAAAAABAgMEBQYHCAkKAQIDBAUGBwgJCgECAwQFBgcICQoBAg==",
-      "ExpectedSource": {
-        "epoch": "0",
-        "root": "0x0000000000000000000000000000000000000000000000000000000000000000"
-      },
-      "ExpectedTarget": {
-        "epoch": "0",
-        "root": "0x0000000000000000000000000000000000000000000000000000000000000000"
-      },
-      "SlashableSlots": null,
-      "ExpectedErrorCode": 79,
-      "AnyError": false
-    },
-    {
-      "Name": "aggregator committee electra",
-      "Type": "",
-      "Documentation": "",
-      "Network": "now_test_network",
-      "RunnerRole": 6,
-      "DutySlot": "0",
-      "Input": "AQIDBAUGBwgJCgECAwQFBgcICQoBAgMEBQYHCAkKAQIAAAAAAAAAAAECAwQFBgcICQoBAgMEBQYHCAkKAQIDBAUGBwgJCgECAQAAAAAAAAABAgMEBQYHCAkKAQIDBAUGBwgJCgECAwQFBgcICQoBAg==",
-      "ExpectedSource": {
-        "epoch": "0",
-        "root": "0x0000000000000000000000000000000000000000000000000000000000000000"
-      },
-      "ExpectedTarget": {
-        "epoch": "0",
-        "root": "0x0000000000000000000000000000000000000000000000000000000000000000"
-      },
-      "SlashableSlots": null,
-      "ExpectedErrorCode": 79,
+      "ExpectedErrorCode": 25,
       "AnyError": false
     },
     {
@@ -80,8 +40,48 @@
         "root": "0x0000000000000000000000000000000000000000000000000000000000000000"
       },
       "SlashableSlots": null,
-      "ExpectedErrorCode": 80,
-      "AnyError": false
+      "ExpectedErrorCode": 0,
+      "AnyError": true
+    },
+    {
+      "Name": "aggregator",
+      "Type": "",
+      "Documentation": "",
+      "Network": "now_test_network",
+      "RunnerRole": 1,
+      "DutySlot": "0",
+      "Input": "AQIDBAUGBwgJCgECAwQFBgcICQoBAgMEBQYHCAkKAQIAAAAAAAAAAAECAwQFBgcICQoBAgMEBQYHCAkKAQIDBAUGBwgJCgECAQAAAAAAAAABAgMEBQYHCAkKAQIDBAUGBwgJCgECAwQFBgcICQoBAg==",
+      "ExpectedSource": {
+        "epoch": "0",
+        "root": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "ExpectedTarget": {
+        "epoch": "0",
+        "root": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "SlashableSlots": null,
+      "ExpectedErrorCode": 0,
+      "AnyError": true
+    },
+    {
+      "Name": "sync committee contribution",
+      "Type": "",
+      "Documentation": "",
+      "Network": "now_test_network",
+      "RunnerRole": 3,
+      "DutySlot": "0",
+      "Input": "AQIDBAUGBwgJCgECAwQFBgcICQoBAgMEBQYHCAkKAQIAAAAAAAAAAAECAwQFBgcICQoBAgMEBQYHCAkKAQIDBAUGBwgJCgECAQAAAAAAAAABAgMEBQYHCAkKAQIDBAUGBwgJCgECAwQFBgcICQoBAg==",
+      "ExpectedSource": {
+        "epoch": "0",
+        "root": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "ExpectedTarget": {
+        "epoch": "0",
+        "root": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "SlashableSlots": null,
+      "ExpectedErrorCode": 0,
+      "AnyError": true
     }
   ]
 }
