@@ -1,0 +1,106 @@
+{
+  "Name": "ptc attestation abstain after an observed duty",
+  "Runner": {
+    "BaseRunner": {
+      "State": {
+        "PreConsensusContainer": {
+          "Signatures": {},
+          "Quorum": 3
+        },
+        "PostConsensusContainer": {
+          "Signatures": {},
+          "Quorum": 3
+        },
+        "RunningInstance": null,
+        "DecidedValue": null,
+        "Finished": false,
+        "ValidatorDuty": {
+          "Type": 7,
+          "PubKey": "0x8e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0",
+          "Slot": "8000012",
+          "ValidatorIndex": "1",
+          "CommitteeIndex": 0,
+          "CommitteeLength": 0,
+          "CommitteesAtSlot": 0,
+          "ValidatorCommitteeIndex": 0,
+          "ValidatorSyncCommitteeIndices": null
+        }
+      },
+      "Share": {
+        "1": {
+          "Committee": [
+            {
+              "SharePubKey": "l9lKgR1kSTYFKp0tSs1kcYl0z2eNvv0mcyTI6fjnA0pKa32HeeJ6AZU4w8Qlw+Xn",
+              "Signer": 1
+            },
+            {
+              "SharePubKey": "przr4wl9dBcbQMcSoDHOsDcds9PEAs8s5pG5Eg87q3XU1W36DzdZFUSZm/GMU1Pt",
+              "Signer": 2
+            },
+            {
+              "SharePubKey": "gJDgt2ZqRezF1O90GKyZ8J5sskQCn+pqCn/Mvp7gi8U53g36Zr5rq8hJPdmd0amN",
+              "Signer": 3
+            },
+            {
+              "SharePubKey": "p8CidrcKXuM5XH1tJlXtYFKKolLU0h7KX8xSI+UMxCvRaLKAq3q1MXNU3d/PPfnk",
+              "Signer": 4
+            }
+          ],
+          "DomainType": [
+            0,
+            0,
+            3,
+            1
+          ],
+          "FeeRecipientAddress": "535953b5a6040074948cf185eaa7d2abbd66808f",
+          "Graffiti": "AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+          "SharePubKey": "l9lKgR1kSTYFKp0tSs1kcYl0z2eNvv0mcyTI6fjnA0pKa32HeeJ6AZU4w8Qlw+Xn",
+          "ValidatorIndex": "1",
+          "ValidatorPubKey": "8e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0"
+        }
+      },
+      "QBFTController": null,
+      "BeaconNetwork": "now_test_network",
+      "RunnerRoleType": 7
+    },
+    "PayloadAttestationData": {
+      "beacon_block_root": "0x0102030405060708090a0102030405060708090a0102030405060708090a0102",
+      "slot": "8000012",
+      "payload_present": true,
+      "blob_data_available": true
+    }
+  },
+  "Messages": [
+    {
+      "Signatures": [
+        "kIGaBkJ11PcZLo5BCDHVbAz+IYgPHhCClxLZv10DH+eMwodxnNSfot1XjNIUHBJ+fPnKbwir+sMRLjIHesRqot5UgLhC3lm0lCd+F1tshipIsWSkNEEi+12t8yhwGolJTPQdQStWQvzmNjUHJ7UP+we7tTgWMO+6Dhd/98RV5hVsTckYbZfzv4eg6MrNYafye5mr7kxduaJS/MWKYQFnCdZCj62KOVj4wtG5HNczSu5FwdiH2cG+2LhbtQ/nvmAEVAcCch+dmywriEKjqwAEgC9RuF7G8MR+YjxIWkZTyjA8FdScmPbHoP1DKb59wTbNdYcwffd6ydshNX0w5C+neQ=="
+      ],
+      "OperatorIDs": [
+        2
+      ],
+      "SSVMessage": {
+        "MsgType": 1,
+        "MsgID": "00000301070000008e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0",
+        "Data": "BwAAAAAAAAAOEnoAAAAAABQAAACAlmqjTXbVdX3RtOX80DbgM8ZviJF9i0EEq2aTcgm226Cg1oXYiesXWEyWMerjWeoLJstSObQa5ykOqaHrG4Gc01GW670wHGFPR/oZzdUL/2A99vLSL37OwmpaF+DKWgi+Wx/AyVJ+VTtt6rQJauJ3L5GJ69B7pj7w9bBYDneH7QIAAAAAAAAAAQAAAAAAAAA="
+      },
+      "FullData": null
+    }
+  ],
+  "DecidedSlashable": false,
+  "PostDutyRunnerStateRoot": "",
+  "OutputMessages": [],
+  "BeaconBroadcastedRoots": null,
+  "DontStartDuty": false,
+  "ExpectedErrorCode": 100,
+  "ValidatorDuty": {
+    "Type": 7,
+    "PubKey": "0x8e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0",
+    "Slot": "8000014",
+    "ValidatorIndex": "1",
+    "CommitteeIndex": 0,
+    "CommitteeLength": 0,
+    "CommitteesAtSlot": 0,
+    "ValidatorCommitteeIndex": 0,
+    "ValidatorSyncCommitteeIndices": null
+  }
+}

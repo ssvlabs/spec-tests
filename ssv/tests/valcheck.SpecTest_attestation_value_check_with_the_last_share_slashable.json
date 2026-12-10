@@ -1,0 +1,30 @@
+{
+  "Name": "attestation value check with the last share slashable",
+  "Type": "Value check: validations for input of different runner roles",
+  "Documentation": "Tests attestation value check rejecting a vote that is slashable for the last of the shares only: every share is checked, not only the first",
+  "Network": "now_test_network",
+  "RunnerRole": 0,
+  "DutySlot": "8000012",
+  "Input": "AQIDBAUGBwgJCgECAwQFBgcICQoBAgMEBQYHCAkKAQIAAAAAAAAAAAECAwQFBgcICQoBAgMEBQYHCAkKAQIDBAUGBwgJCgECAQAAAAAAAAABAgMEBQYHCAkKAQIDBAUGBwgJCgECAwQFBgcICQoBAgEAAAAAAAAA",
+  "ExpectedSource": {
+    "epoch": "0",
+    "root": "0x0102030405060708090a0102030405060708090a0102030405060708090a0102"
+  },
+  "ExpectedTarget": {
+    "epoch": "1",
+    "root": "0x0102030405060708090a0102030405060708090a0102030405060708090a0102"
+  },
+  "SlashableSlots": {
+    "42409cb09fa945fa6a168cf8b0861045d6e562f211a70c4a1cdbcf0417898763": [
+      "8000012"
+    ]
+  },
+  "ShareValidatorsPK": [
+    "X0cRp5bBEWtRGOw1J5+2TVUdmziBPSk5lU3S31Fg09k=",
+    "SOTAo46Q+TUtHQlIlEZEPr0XsZBPTwAC/olMLD9iRXo=",
+    "Zdx8F59oNHzxL4bhxR5U6K7u1XnUxxUIK7igOCwagVM=",
+    "QkCcsJ+pRfpqFoz4sIYQRdblYvIRpwxKHNvPBBeJh2M="
+  ],
+  "ExpectedErrorCode": 33,
+  "AnyError": false
+}
