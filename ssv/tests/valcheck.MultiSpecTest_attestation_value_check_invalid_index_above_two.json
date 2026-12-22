@@ -1,0 +1,47 @@
+{
+  "Name": "attestation value check invalid index above two",
+  "Type": "Multi value check: multiple value check tests",
+  "Documentation": "Tests attestation value check rejecting attestation data indices 3 and the largest uint64 (SIP #94 §2: only 0 and 1 are valid)",
+  "Tests": [
+    {
+      "Name": "index 3",
+      "Type": "",
+      "Documentation": "",
+      "Network": "now_test_network",
+      "RunnerRole": 0,
+      "DutySlot": "8000012",
+      "Input": "AQIDBAUGBwgJCgECAwQFBgcICQoBAgMEBQYHCAkKAQIAAAAAAAAAAAECAwQFBgcICQoBAgMEBQYHCAkKAQIDBAUGBwgJCgECAQAAAAAAAAABAgMEBQYHCAkKAQIDBAUGBwgJCgECAwQFBgcICQoBAgMAAAAAAAAA",
+      "ExpectedSource": {
+        "epoch": "0",
+        "root": "0x0102030405060708090a0102030405060708090a0102030405060708090a0102"
+      },
+      "ExpectedTarget": {
+        "epoch": "1",
+        "root": "0x0102030405060708090a0102030405060708090a0102030405060708090a0102"
+      },
+      "SlashableSlots": null,
+      "ExpectedErrorCode": 96,
+      "AnyError": false
+    },
+    {
+      "Name": "index max uint64",
+      "Type": "",
+      "Documentation": "",
+      "Network": "now_test_network",
+      "RunnerRole": 0,
+      "DutySlot": "8000012",
+      "Input": "AQIDBAUGBwgJCgECAwQFBgcICQoBAgMEBQYHCAkKAQIAAAAAAAAAAAECAwQFBgcICQoBAgMEBQYHCAkKAQIDBAUGBwgJCgECAQAAAAAAAAABAgMEBQYHCAkKAQIDBAUGBwgJCgECAwQFBgcICQoBAv//////////",
+      "ExpectedSource": {
+        "epoch": "0",
+        "root": "0x0102030405060708090a0102030405060708090a0102030405060708090a0102"
+      },
+      "ExpectedTarget": {
+        "epoch": "1",
+        "root": "0x0102030405060708090a0102030405060708090a0102030405060708090a0102"
+      },
+      "SlashableSlots": null,
+      "ExpectedErrorCode": 96,
+      "AnyError": false
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "Name": "proposer preferences reemission applies partials prior preference rejected",
+  "Runner": {
+    "BaseRunner": {
+      "State": null,
+      "Share": {
+        "1": {
+          "Committee": [
+            {
+              "SharePubKey": "l9lKgR1kSTYFKp0tSs1kcYl0z2eNvv0mcyTI6fjnA0pKa32HeeJ6AZU4w8Qlw+Xn",
+              "Signer": 1
+            },
+            {
+              "SharePubKey": "przr4wl9dBcbQMcSoDHOsDcds9PEAs8s5pG5Eg87q3XU1W36DzdZFUSZm/GMU1Pt",
+              "Signer": 2
+            },
+            {
+              "SharePubKey": "gJDgt2ZqRezF1O90GKyZ8J5sskQCn+pqCn/Mvp7gi8U53g36Zr5rq8hJPdmd0amN",
+              "Signer": 3
+            },
+            {
+              "SharePubKey": "p8CidrcKXuM5XH1tJlXtYFKKolLU0h7KX8xSI+UMxCvRaLKAq3q1MXNU3d/PPfnk",
+              "Signer": 4
+            }
+          ],
+          "DomainType": [
+            0,
+            0,
+            3,
+            1
+          ],
+          "FeeRecipientAddress": "535953b5a6040074948cf185eaa7d2abbd66808f",
+          "Graffiti": "AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+          "SharePubKey": "l9lKgR1kSTYFKp0tSs1kcYl0z2eNvv0mcyTI6fjnA0pKa32HeeJ6AZU4w8Qlw+Xn",
+          "ValidatorIndex": "1",
+          "ValidatorPubKey": "8e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0"
+        }
+      },
+      "QBFTController": null,
+      "BeaconNetwork": "now_test_network",
+      "RunnerRoleType": 8
+    },
+    "BySlot": {
+      "8000012": {
+        "BaseRunner": {
+          "State": {
+            "PreConsensusContainer": {
+              "Signatures": {},
+              "Quorum": 3
+            },
+            "PostConsensusContainer": {
+              "Signatures": {},
+              "Quorum": 3
+            },
+            "RunningInstance": null,
+            "DecidedValue": null,
+            "Finished": false,
+            "ValidatorDuty": {
+              "Type": 8,
+              "PubKey": "0x8e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0",
+              "Slot": "8000012",
+              "ValidatorIndex": "1",
+              "CommitteeIndex": 0,
+              "CommitteeLength": 0,
+              "CommitteesAtSlot": 0,
+              "ValidatorCommitteeIndex": 0,
+              "ValidatorSyncCommitteeIndices": null
+            }
+          },
+          "Share": {
+            "1": {
+              "Committee": [
+                {
+                  "SharePubKey": "l9lKgR1kSTYFKp0tSs1kcYl0z2eNvv0mcyTI6fjnA0pKa32HeeJ6AZU4w8Qlw+Xn",
+                  "Signer": 1
+                },
+                {
+                  "SharePubKey": "przr4wl9dBcbQMcSoDHOsDcds9PEAs8s5pG5Eg87q3XU1W36DzdZFUSZm/GMU1Pt",
+                  "Signer": 2
+                },
+                {
+                  "SharePubKey": "gJDgt2ZqRezF1O90GKyZ8J5sskQCn+pqCn/Mvp7gi8U53g36Zr5rq8hJPdmd0amN",
+                  "Signer": 3
+                },
+                {
+                  "SharePubKey": "p8CidrcKXuM5XH1tJlXtYFKKolLU0h7KX8xSI+UMxCvRaLKAq3q1MXNU3d/PPfnk",
+                  "Signer": 4
+                }
+              ],
+              "DomainType": [
+                0,
+                0,
+                3,
+                1
+              ],
+              "FeeRecipientAddress": "535953b5a6040074948cf185eaa7d2abbd66808f",
+              "Graffiti": "AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+              "SharePubKey": "l9lKgR1kSTYFKp0tSs1kcYl0z2eNvv0mcyTI6fjnA0pKa32HeeJ6AZU4w8Qlw+Xn",
+              "ValidatorIndex": "1",
+              "ValidatorPubKey": "8e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0"
+            }
+          },
+          "QBFTController": null,
+          "BeaconNetwork": "now_test_network",
+          "RunnerRoleType": 8
+        },
+        "ProposerPreferences": {
+          "dependent_root": "0x0102030405060708090a0102030405060708090a0102030405060708090a0102",
+          "proposal_slot": "8000012",
+          "validator_index": "1",
+          "fee_recipient": "0x535953b5a6040074948cf185eaa7d2abbd66808f",
+          "target_gas_limit": "36000000"
+        },
+        "BuilderRequestAuths": null
+      }
+    },
+    "BuilderEntries": null
+  },
+  "PreDutyMessages": [
+    {
+      "Signatures": [
+        "TY1DcpoHYN78KjLRTuO1/sojpf1qBdQZOvF8B5QmAoZd9hxV0c5ASQODhI2r34clNy1LWUgJu8JF7Hs1cv9I0EQoyU3PVMK65nw7Yz/5xt5TEQpqgCCVs9Fb3BsW++k2TMd7uT22sNV3ozivnB5ONRF71eAO/ukIBqheFRRvWBaeJ5DMrFkSXhJZiLv0DtI9czqXqIrDjgfSdaV6zf7vm2/vNJ7VfAjzVd0qjMUlStdjSt8hmgd8SFVRrJ5kBKk9vmxn40ED2IV0JfA8ervD0rX4CyRb5dN5KVJdf5LyLB3nWh4rjDYNvXaj0KHeWXz764awCVvL+/Y88m0ccgwCoQ=="
+      ],
+      "OperatorIDs": [
+        2
+      ],
+      "SSVMessage": {
+        "MsgType": 1,
+        "MsgID": "00000301080000008e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0",
+        "Data": "CAAAAAAAAAAMEnoAAAAAABQAAAC1XkvIen60JUhxQg8/afR4p3ZEeedv3TWYnZ84mT7o0W6KeUik0GpRvWmk97Nxup0URrYCNPCT612tck9tXhZH4yBkl5M7xkoA57nKxnOS4WDx7oPJSixpkylQ/Ij36h9s50Fu1mi77YoEUonVdqPl/aHXZWemWVY8Cj7JXUdAFAIAAAAAAAAAAQAAAAAAAAA="
+      },
+      "FullData": null
+    },
+    {
+      "Signatures": [
+        "oYx0frJLgcBTX6hMThDJt60f+f/8LxBz/DjiIZgWX+a2NPiTmGpbv3B3S79zZyTNODP5shL9AEQrpz7hQZvXWimlddlVpsYN+aoS5uym5yn9PvHTWngxRW0bbOF6pb/KcgUzWDmTWsdKf7ZyIgyAlt0OG0ZCeTXf8lcZkIA0/LSTwrnvkXOwugfvNL5VllkpOgKadbCPo35svLjBo3pW2NspepCo1nVpORwe+nX0SqgFgTCcV8yDy+8OIOP1PdE9kNeWOeIX1cdH44sq5a0AmepD8mOQpIWWpXKW/ZpA86VpyqzOEJQlm7ic+WftfZrr01sWxuDHun/+dNN0OtFZBg=="
+      ],
+      "OperatorIDs": [
+        3
+      ],
+      "SSVMessage": {
+        "MsgType": 1,
+        "MsgID": "00000301080000008e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0",
+        "Data": "CAAAAAAAAAAMEnoAAAAAABQAAACvGYp9QF/7uQMIcTdvKqbntxobSltadw6rQnZd5FF5h32w+SHcBDMgJV3OSu83TaMPQ0rokxsuqfartom0Mk5wemhkk4FZWct5WaOvB3sr1fG7xTJXjMeM4eqHSMxqRjBs50Fu1mi77YoEUonVdqPl/aHXZWemWVY8Cj7JXUdAFAMAAAAAAAAAAQAAAAAAAAA="
+      },
+      "FullData": null
+    },
+    {
+      "Signatures": [
+        "en3Bg3t2c0ZSdoW62Ti2SpIIiD6D61bdGwNkuUBs+P+FTTHPGwIMpTl4AG6HnvH/SehecKjOZg0vNIKx2GYRSEA0GA4iY1zT7qQe//tqpwpNNMoqvqXXQq4cY1Fl8zdu5wzQofnuHHvFWqQ7Fx+h8FnCAdJXyhGVVRvdybbtVbIq47sG6J/KpYGdtfzJMr2JEFW+vtZGdBT09Z1rJAo9yUioLwVdbehxP+FntRTABTvj+L8Mrf4aIOzu7KmxbAlgDjs68DJgdafuqRpAapp+1yvxmOzGfAelUHsQ6y22khQw4yoEiRd/yquLGQvCOecMdTQ27ZM0uawXEEmhNT9fDw=="
+      ],
+      "OperatorIDs": [
+        4
+      ],
+      "SSVMessage": {
+        "MsgType": 1,
+        "MsgID": "00000301080000008e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0",
+        "Data": "CAAAAAAAAAAMEnoAAAAAABQAAACJzkZigrMP8NEnbQaZM4SGLjnlno4BGQyKVbk63CSTL0fxESGrexxa8zdOvfGA970HLzuj7F+wlnR0LoN+hCHYbvV2XPuy2wP1HERhxKj5DHW+S6F63PchgTuxpYBVLgVs50Fu1mi77YoEUonVdqPl/aHXZWemWVY8Cj7JXUdAFAQAAAAAAAAAAQAAAAAAAAA="
+      },
+      "FullData": null
+    }
+  ],
+  "Messages": [],
+  "DecidedSlashable": false,
+  "PostDutyRunnerStateRoot": "",
+  "OutputMessages": [
+    {
+      "Type": 8,
+      "Slot": "8000012",
+      "Messages": [
+        {
+          "PartialSignature": "995459c2781bd8d4c92ed3f0bad82a3e965837bee9ed9c4da0705f72b7b2de316b0c405370e34203e9112a1cffac5d660c055267815a113e09dddefbf534193d39e79bbf05a1574ddb8ecb151307c5b1a2b157f2fcaab608522b006525a9e280",
+          "Signer": 1,
+          "SigningRoot": "6ce7416ed668bbed8a045289d576a3e5fda1d76567a659563c0a3ec95d474014",
+          "ValidatorIndex": "1"
+        }
+      ]
+    }
+  ],
+  "BeaconBroadcastedRoots": [
+    "b0309777b9479b4d20e1a988ebdd6116398906a0d7e23dff8a94e4b483735055"
+  ],
+  "DontStartDuty": false,
+  "ExpectedErrorCode": 41,
+  "ValidatorDuty": {
+    "Type": 8,
+    "PubKey": "0x8e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0",
+    "Slot": "8000012",
+    "ValidatorIndex": "1",
+    "CommitteeIndex": 0,
+    "CommitteeLength": 0,
+    "CommitteesAtSlot": 0,
+    "ValidatorCommitteeIndex": 0,
+    "ValidatorSyncCommitteeIndices": null
+  }
+}
