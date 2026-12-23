@@ -29,7 +29,7 @@
     }
   ],
   "OutputMessages": null,
-  "ExpectedErrorCode": 69,
+  "ExpectedErrorCode": 71,
   "Controller": {
     "Identifier": "AQIDBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
     "Height": 0,
