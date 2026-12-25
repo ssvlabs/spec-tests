@@ -1,0 +1,22 @@
+{
+  "Name": "valid meta data when type ContributionProofs",
+  "Type": "Partial signature messages: validation of partial signature messages",
+  "Documentation": "Test validation of partial signature message with contribution proof metadata type",
+  "Messages": [
+    {
+      "Type": 3,
+      "Slot": "8000012",
+      "Messages": [
+        {
+          "PartialSignature": "8518525d91fba93c680c3b7271d746f87075faccbf2bd8c100f937217d6ba47029676840fd063501cc1ffae952acd32f0684bbf9c7f6872617b1fa0639dab801458725c7617d70353dc9e6627b120168ce60fab76a2a45d591bba20d6f26fd0d",
+          "Signer": 1,
+          "SigningRoot": "3cb5a0a06b12969f7724995fdd03bc948b665f2272cd5bd34a0d7c31f90d7d67",
+          "ValidatorIndex": "1"
+        }
+      ]
+    }
+  ],
+  "EncodedMessages": null,
+  "ExpectedRoots": null,
+  "ExpectedErrorCode": 0
+}
