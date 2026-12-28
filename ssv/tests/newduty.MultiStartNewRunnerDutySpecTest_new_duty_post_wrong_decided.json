@@ -43,7 +43,7 @@
                   ],
                   "DomainType": "00000301"
                 },
-                "ID": "AAADAQYAAAAAAAAAAAAAAAAAAAAAAAAAz5et7ttZ4Fv9c6K0wqiIVwjE9PcMhMZLJxIOcqtzO3I=",
+                "ID": "AAADAQMAAACOgAZlUagbMYJYcJ7a990fY81oag5NuLKbu3rP5lYIZ3r1pSfZRI7keDVIXgK1C8A=",
                 "Round": 1,
                 "Height": 0,
                 "LastPreparedRound": 0,
@@ -68,24 +68,19 @@
             },
             "DecidedValue": null,
             "Finished": false,
-            "AggregatorCommitteeDuty": {
+            "ValidatorDuty": {
+              "Type": 4,
+              "PubKey": "0x8e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0",
               "Slot": "12",
-              "ValidatorDuties": [
-                {
-                  "Type": 4,
-                  "PubKey": "0xb99696418493e6f324c8f7680f4de75e97fc9bdf709b93fb21149f4267eeaabae6c89d1091657d2c54eb387d8e6e3847",
-                  "Slot": "12",
-                  "ValidatorIndex": "1",
-                  "CommitteeIndex": 3,
-                  "CommitteeLength": 128,
-                  "CommitteesAtSlot": 36,
-                  "ValidatorCommitteeIndex": 11,
-                  "ValidatorSyncCommitteeIndices": [
-                    0,
-                    129,
-                    257
-                  ]
-                }
+              "ValidatorIndex": "1",
+              "CommitteeIndex": 3,
+              "CommitteeLength": 128,
+              "CommitteesAtSlot": 36,
+              "ValidatorCommitteeIndex": 11,
+              "ValidatorSyncCommitteeIndices": [
+                0,
+                1,
+                2
               ]
             }
           },
@@ -123,7 +118,7 @@
             }
           },
           "QBFTController": {
-            "Identifier": "AAADAQYAAAAAAAAAAAAAAAAAAAAAAAAAz5et7ttZ4Fv9c6K0wqiIVwjE9PcMhMZLJxIOcqtzO3I=",
+            "Identifier": "AAADAQMAAACOgAZlUagbMYJYcJ7a990fY81oag5NuLKbu3rP5lYIZ3r1pSfZRI7keDVIXgK1C8A=",
             "Height": 50,
             "StoredInstances": [
               {
@@ -153,7 +148,7 @@
                     ],
                     "DomainType": "00000301"
                   },
-                  "ID": "AAADAQYAAAAAAAAAAAAAAAAAAAAAAAAAz5et7ttZ4Fv9c6K0wqiIVwjE9PcMhMZLJxIOcqtzO3I=",
+                  "ID": "AAADAQMAAACOgAZlUagbMYJYcJ7a990fY81oag5NuLKbu3rP5lYIZ3r1pSfZRI7keDVIXgK1C8A=",
                   "Round": 1,
                   "Height": 50,
                   "LastPreparedRound": 0,
@@ -203,7 +198,7 @@
                     ],
                     "DomainType": "00000301"
                   },
-                  "ID": "AAADAQYAAAAAAAAAAAAAAAAAAAAAAAAAz5et7ttZ4Fv9c6K0wqiIVwjE9PcMhMZLJxIOcqtzO3I=",
+                  "ID": "AAADAQMAAACOgAZlUagbMYJYcJ7a990fY81oag5NuLKbu3rP5lYIZ3r1pSfZRI7keDVIXgK1C8A=",
                   "Round": 1,
                   "Height": 0,
                   "LastPreparedRound": 0,
@@ -254,13 +249,13 @@
             }
           },
           "BeaconNetwork": "now_test_network",
-          "RunnerRoleType": 6
+          "RunnerRoleType": 3
         }
       },
       "PostDutyRunnerStateRoot": "4fce8afe24a8f812c9daccfb54c8247771c88b48d161b06901669d1e23ce7a0d",
       "OutputMessages": [
         {
-          "Type": 6,
+          "Type": 3,
           "Slot": "12",
           "Messages": [
             {
@@ -284,25 +279,20 @@
           ]
         }
       ],
-      "ExpectedErrorCode": 40,
-      "AggregatorCommitteeDuty": {
+      "ExpectedErrorCode": 42,
+      "ValidatorDuty": {
+        "Type": 4,
+        "PubKey": "0x8e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0",
         "Slot": "12",
-        "ValidatorDuties": [
-          {
-            "Type": 4,
-            "PubKey": "0xb99696418493e6f324c8f7680f4de75e97fc9bdf709b93fb21149f4267eeaabae6c89d1091657d2c54eb387d8e6e3847",
-            "Slot": "12",
-            "ValidatorIndex": "1",
-            "CommitteeIndex": 3,
-            "CommitteeLength": 128,
-            "CommitteesAtSlot": 36,
-            "ValidatorCommitteeIndex": 11,
-            "ValidatorSyncCommitteeIndices": [
-              0,
-              129,
-              257
-            ]
-          }
+        "ValidatorIndex": "1",
+        "CommitteeIndex": 3,
+        "CommitteeLength": 128,
+        "CommitteesAtSlot": 36,
+        "ValidatorCommitteeIndex": 11,
+        "ValidatorSyncCommitteeIndices": [
+          0,
+          1,
+          2
         ]
       }
     },
@@ -566,7 +556,7 @@
           ]
         }
       ],
-      "ExpectedErrorCode": 40,
+      "ExpectedErrorCode": 42,
       "ValidatorDuty": {
         "Type": 2,
         "PubKey": "0x8e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0",
@@ -619,7 +609,7 @@
                   ],
                   "DomainType": "00000301"
                 },
-                "ID": "AAADAQYAAAAAAAAAAAAAAAAAAAAAAAAAz5et7ttZ4Fv9c6K0wqiIVwjE9PcMhMZLJxIOcqtzO3I=",
+                "ID": "AAADAQEAAACOgAZlUagbMYJYcJ7a990fY81oag5NuLKbu3rP5lYIZ3r1pSfZRI7keDVIXgK1C8A=",
                 "Round": 1,
                 "Height": 0,
                 "LastPreparedRound": 0,
@@ -644,21 +634,16 @@
             },
             "DecidedValue": null,
             "Finished": false,
-            "AggregatorCommitteeDuty": {
+            "ValidatorDuty": {
+              "Type": 1,
+              "PubKey": "0x8e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0",
               "Slot": "12",
-              "ValidatorDuties": [
-                {
-                  "Type": 1,
-                  "PubKey": "0xb99696418493e6f324c8f7680f4de75e97fc9bdf709b93fb21149f4267eeaabae6c89d1091657d2c54eb387d8e6e3847",
-                  "Slot": "12",
-                  "ValidatorIndex": "1",
-                  "CommitteeIndex": 3,
-                  "CommitteeLength": 128,
-                  "CommitteesAtSlot": 36,
-                  "ValidatorCommitteeIndex": 11,
-                  "ValidatorSyncCommitteeIndices": null
-                }
-              ]
+              "ValidatorIndex": "1",
+              "CommitteeIndex": 22,
+              "CommitteeLength": 128,
+              "CommitteesAtSlot": 36,
+              "ValidatorCommitteeIndex": 11,
+              "ValidatorSyncCommitteeIndices": null
             }
           },
           "Share": {
@@ -695,7 +680,7 @@
             }
           },
           "QBFTController": {
-            "Identifier": "AAADAQYAAAAAAAAAAAAAAAAAAAAAAAAAz5et7ttZ4Fv9c6K0wqiIVwjE9PcMhMZLJxIOcqtzO3I=",
+            "Identifier": "AAADAQEAAACOgAZlUagbMYJYcJ7a990fY81oag5NuLKbu3rP5lYIZ3r1pSfZRI7keDVIXgK1C8A=",
             "Height": 62,
             "StoredInstances": [
               {
@@ -725,7 +710,7 @@
                     ],
                     "DomainType": "00000301"
                   },
-                  "ID": "AAADAQYAAAAAAAAAAAAAAAAAAAAAAAAAz5et7ttZ4Fv9c6K0wqiIVwjE9PcMhMZLJxIOcqtzO3I=",
+                  "ID": "AAADAQEAAACOgAZlUagbMYJYcJ7a990fY81oag5NuLKbu3rP5lYIZ3r1pSfZRI7keDVIXgK1C8A=",
                   "Round": 1,
                   "Height": 62,
                   "LastPreparedRound": 0,
@@ -775,7 +760,7 @@
                     ],
                     "DomainType": "00000301"
                   },
-                  "ID": "AAADAQYAAAAAAAAAAAAAAAAAAAAAAAAAz5et7ttZ4Fv9c6K0wqiIVwjE9PcMhMZLJxIOcqtzO3I=",
+                  "ID": "AAADAQEAAACOgAZlUagbMYJYcJ7a990fY81oag5NuLKbu3rP5lYIZ3r1pSfZRI7keDVIXgK1C8A=",
                   "Round": 1,
                   "Height": 0,
                   "LastPreparedRound": 0,
@@ -826,13 +811,13 @@
             }
           },
           "BeaconNetwork": "now_test_network",
-          "RunnerRoleType": 6
+          "RunnerRoleType": 1
         }
       },
       "PostDutyRunnerStateRoot": "533fa28f89164dc4a26bdd4e2cd55cca8c17375d3e88251f2480ae727ced1ee1",
       "OutputMessages": [
         {
-          "Type": 6,
+          "Type": 2,
           "Slot": "12",
           "Messages": [
             {
@@ -844,22 +829,17 @@
           ]
         }
       ],
-      "ExpectedErrorCode": 40,
-      "AggregatorCommitteeDuty": {
+      "ExpectedErrorCode": 42,
+      "ValidatorDuty": {
+        "Type": 1,
+        "PubKey": "0x8e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0",
         "Slot": "12",
-        "ValidatorDuties": [
-          {
-            "Type": 1,
-            "PubKey": "0xb99696418493e6f324c8f7680f4de75e97fc9bdf709b93fb21149f4267eeaabae6c89d1091657d2c54eb387d8e6e3847",
-            "Slot": "12",
-            "ValidatorIndex": "1",
-            "CommitteeIndex": 3,
-            "CommitteeLength": 128,
-            "CommitteesAtSlot": 36,
-            "ValidatorCommitteeIndex": 11,
-            "ValidatorSyncCommitteeIndices": null
-          }
-        ]
+        "ValidatorIndex": "1",
+        "CommitteeIndex": 22,
+        "CommitteeLength": 128,
+        "CommitteesAtSlot": 36,
+        "ValidatorCommitteeIndex": 11,
+        "ValidatorSyncCommitteeIndices": null
       }
     },
     {
@@ -902,7 +882,7 @@
                   ],
                   "DomainType": "00000301"
                 },
-                "ID": "AAADAQYAAAAAAAAAAAAAAAAAAAAAAAAAz5et7ttZ4Fv9c6K0wqiIVwjE9PcMhMZLJxIOcqtzO3I=",
+                "ID": "AAADAQEAAACOgAZlUagbMYJYcJ7a990fY81oag5NuLKbu3rP5lYIZ3r1pSfZRI7keDVIXgK1C8A=",
                 "Round": 1,
                 "Height": 0,
                 "LastPreparedRound": 0,
@@ -927,21 +907,16 @@
             },
             "DecidedValue": null,
             "Finished": false,
-            "AggregatorCommitteeDuty": {
+            "ValidatorDuty": {
+              "Type": 1,
+              "PubKey": "0x8e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0",
               "Slot": "7424012",
-              "ValidatorDuties": [
-                {
-                  "Type": 1,
-                  "PubKey": "0xb99696418493e6f324c8f7680f4de75e97fc9bdf709b93fb21149f4267eeaabae6c89d1091657d2c54eb387d8e6e3847",
-                  "Slot": "7424012",
-                  "ValidatorIndex": "1",
-                  "CommitteeIndex": 3,
-                  "CommitteeLength": 128,
-                  "CommitteesAtSlot": 36,
-                  "ValidatorCommitteeIndex": 11,
-                  "ValidatorSyncCommitteeIndices": null
-                }
-              ]
+              "ValidatorIndex": "1",
+              "CommitteeIndex": 22,
+              "CommitteeLength": 128,
+              "CommitteesAtSlot": 36,
+              "ValidatorCommitteeIndex": 11,
+              "ValidatorSyncCommitteeIndices": null
             }
           },
           "Share": {
@@ -978,7 +953,7 @@
             }
           },
           "QBFTController": {
-            "Identifier": "AAADAQYAAAAAAAAAAAAAAAAAAAAAAAAAz5et7ttZ4Fv9c6K0wqiIVwjE9PcMhMZLJxIOcqtzO3I=",
+            "Identifier": "AAADAQEAAACOgAZlUagbMYJYcJ7a990fY81oag5NuLKbu3rP5lYIZ3r1pSfZRI7keDVIXgK1C8A=",
             "Height": 7424062,
             "StoredInstances": [
               {
@@ -1008,7 +983,7 @@
                     ],
                     "DomainType": "00000301"
                   },
-                  "ID": "AAADAQYAAAAAAAAAAAAAAAAAAAAAAAAAz5et7ttZ4Fv9c6K0wqiIVwjE9PcMhMZLJxIOcqtzO3I=",
+                  "ID": "AAADAQEAAACOgAZlUagbMYJYcJ7a990fY81oag5NuLKbu3rP5lYIZ3r1pSfZRI7keDVIXgK1C8A=",
                   "Round": 1,
                   "Height": 7424062,
                   "LastPreparedRound": 0,
@@ -1058,7 +1033,7 @@
                     ],
                     "DomainType": "00000301"
                   },
-                  "ID": "AAADAQYAAAAAAAAAAAAAAAAAAAAAAAAAz5et7ttZ4Fv9c6K0wqiIVwjE9PcMhMZLJxIOcqtzO3I=",
+                  "ID": "AAADAQEAAACOgAZlUagbMYJYcJ7a990fY81oag5NuLKbu3rP5lYIZ3r1pSfZRI7keDVIXgK1C8A=",
                   "Round": 1,
                   "Height": 0,
                   "LastPreparedRound": 0,
@@ -1109,13 +1084,13 @@
             }
           },
           "BeaconNetwork": "now_test_network",
-          "RunnerRoleType": 6
+          "RunnerRoleType": 1
         }
       },
       "PostDutyRunnerStateRoot": "533fa28f89164dc4a26bdd4e2cd55cca8c17375d3e88251f2480ae727ced1ee1",
       "OutputMessages": [
         {
-          "Type": 6,
+          "Type": 2,
           "Slot": "7424012",
           "Messages": [
             {
@@ -1127,22 +1102,17 @@
           ]
         }
       ],
-      "ExpectedErrorCode": 40,
-      "AggregatorCommitteeDuty": {
+      "ExpectedErrorCode": 42,
+      "ValidatorDuty": {
+        "Type": 1,
+        "PubKey": "0x8e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0",
         "Slot": "7424012",
-        "ValidatorDuties": [
-          {
-            "Type": 1,
-            "PubKey": "0xb99696418493e6f324c8f7680f4de75e97fc9bdf709b93fb21149f4267eeaabae6c89d1091657d2c54eb387d8e6e3847",
-            "Slot": "7424012",
-            "ValidatorIndex": "1",
-            "CommitteeIndex": 3,
-            "CommitteeLength": 128,
-            "CommitteesAtSlot": 36,
-            "ValidatorCommitteeIndex": 11,
-            "ValidatorSyncCommitteeIndices": null
-          }
-        ]
+        "ValidatorIndex": "1",
+        "CommitteeIndex": 22,
+        "CommitteeLength": 128,
+        "CommitteesAtSlot": 36,
+        "ValidatorCommitteeIndex": 11,
+        "ValidatorSyncCommitteeIndices": null
       }
     },
     {
@@ -1397,7 +1367,7 @@
       },
       "PostDutyRunnerStateRoot": "",
       "OutputMessages": null,
-      "ExpectedErrorCode": 40,
+      "ExpectedErrorCode": 42,
       "CommitteeDuty": {
         "Slot": "12",
         "ValidatorDuties": [
@@ -1494,8 +1464,8 @@
                   "ValidatorCommitteeIndex": 11,
                   "ValidatorSyncCommitteeIndices": [
                     0,
-                    129,
-                    257
+                    1,
+                    2
                   ]
                 }
               ]
@@ -1671,7 +1641,7 @@
       },
       "PostDutyRunnerStateRoot": "",
       "OutputMessages": null,
-      "ExpectedErrorCode": 40,
+      "ExpectedErrorCode": 42,
       "CommitteeDuty": {
         "Slot": "12",
         "ValidatorDuties": [
@@ -1686,8 +1656,8 @@
             "ValidatorCommitteeIndex": 11,
             "ValidatorSyncCommitteeIndices": [
               0,
-              129,
-              257
+              1,
+              2
             ]
           }
         ]
@@ -1783,8 +1753,8 @@
                   "ValidatorCommitteeIndex": 11,
                   "ValidatorSyncCommitteeIndices": [
                     0,
-                    129,
-                    257
+                    1,
+                    2
                   ]
                 }
               ]
@@ -1960,7 +1930,7 @@
       },
       "PostDutyRunnerStateRoot": "",
       "OutputMessages": null,
-      "ExpectedErrorCode": 40,
+      "ExpectedErrorCode": 42,
       "CommitteeDuty": {
         "Slot": "12",
         "ValidatorDuties": [
@@ -1986,8 +1956,8 @@
             "ValidatorCommitteeIndex": 11,
             "ValidatorSyncCommitteeIndices": [
               0,
-              129,
-              257
+              1,
+              2
             ]
           }
         ]
@@ -2245,7 +2215,7 @@
       },
       "PostDutyRunnerStateRoot": "",
       "OutputMessages": null,
-      "ExpectedErrorCode": 40,
+      "ExpectedErrorCode": 42,
       "CommitteeDuty": {
         "Slot": "7424012",
         "ValidatorDuties": [
@@ -2342,8 +2312,8 @@
                   "ValidatorCommitteeIndex": 11,
                   "ValidatorSyncCommitteeIndices": [
                     0,
-                    129,
-                    257
+                    1,
+                    2
                   ]
                 }
               ]
@@ -2519,7 +2489,7 @@
       },
       "PostDutyRunnerStateRoot": "",
       "OutputMessages": null,
-      "ExpectedErrorCode": 40,
+      "ExpectedErrorCode": 42,
       "CommitteeDuty": {
         "Slot": "7424012",
         "ValidatorDuties": [
@@ -2534,8 +2504,8 @@
             "ValidatorCommitteeIndex": 11,
             "ValidatorSyncCommitteeIndices": [
               0,
-              129,
-              257
+              1,
+              2
             ]
           }
         ]
@@ -2631,8 +2601,8 @@
                   "ValidatorCommitteeIndex": 11,
                   "ValidatorSyncCommitteeIndices": [
                     0,
-                    129,
-                    257
+                    1,
+                    2
                   ]
                 }
               ]
@@ -2808,7 +2778,7 @@
       },
       "PostDutyRunnerStateRoot": "",
       "OutputMessages": null,
-      "ExpectedErrorCode": 40,
+      "ExpectedErrorCode": 42,
       "CommitteeDuty": {
         "Slot": "7424012",
         "ValidatorDuties": [
@@ -2834,8 +2804,8 @@
             "ValidatorCommitteeIndex": 11,
             "ValidatorSyncCommitteeIndices": [
               0,
-              129,
-              257
+              1,
+              2
             ]
           }
         ]

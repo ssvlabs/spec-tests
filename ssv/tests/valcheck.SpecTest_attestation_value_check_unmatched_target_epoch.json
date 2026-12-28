@@ -15,6 +15,6 @@
     "root": "0x0102030405060708090a0102030405060708090a0102030405060708090a0102"
   },
   "SlashableSlots": {},
-  "ExpectedErrorCode": 27,
+  "ExpectedErrorCode": 29,
   "AnyError": false
 }
