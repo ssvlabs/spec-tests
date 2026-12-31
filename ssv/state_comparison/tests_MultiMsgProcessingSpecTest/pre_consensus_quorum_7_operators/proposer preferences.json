@@ -1,0 +1,214 @@
+{
+  "BaseRunner": {
+    "State": null,
+    "Share": {
+      "1": {
+        "Committee": [
+          {
+            "SharePubKey": "pgeB9Ugap70IWdx7qiW7a/5Sui+4l3+5o8E9G7Jwft5FpQ//kRMQ8JHjF1CS3Ayd",
+            "Signer": 1
+          },
+          {
+            "SharePubKey": "jXMElrInKT59Ivf870VECBSYqoRdTtqhs7Or/D+Qc2MY93LkXDd6Gk5EPv2tvwkR",
+            "Signer": 2
+          },
+          {
+            "SharePubKey": "rkjWpS2fbSz6YIt7WZh1uz/Ta5PIUobPIHtkeGBU4ThuB7FiNUTE5z1OvVd59zb/",
+            "Signer": 3
+          },
+          {
+            "SharePubKey": "uUAZ/1poWAPUaMIEoLiaOBdsfoYOi0UyOIzBZ2ubkkhvnlx1KQMnNYKACivwHB95",
+            "Signer": 4
+          },
+          {
+            "SharePubKey": "goikQONEw8kSjkdq2ejAonhyRiZEYfKJ29AhfksG45MjLCSCYKjtp3Uv7sPcgXpE",
+            "Signer": 5
+          },
+          {
+            "SharePubKey": "t7peJG6pEiaHaGK5C1xgtZyEv5P6Hbncm4LXr/0rielwAtcEC2obSlUbuBKcfEQH",
+            "Signer": 6
+          },
+          {
+            "SharePubKey": "lEKsE9YbFjwNewZRv5c/1jTXFaGJudKyyBP47EoWVsDtEmsINEmYmBbObebc/x6Y",
+            "Signer": 7
+          }
+        ],
+        "DomainType": [
+          0,
+          0,
+          3,
+          1
+        ],
+        "FeeRecipientAddress": "535953b5a6040074948cf185eaa7d2abbd66808f",
+        "Graffiti": "AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+        "SharePubKey": "pgeB9Ugap70IWdx7qiW7a/5Sui+4l3+5o8E9G7Jwft5FpQ//kRMQ8JHjF1CS3Ayd",
+        "ValidatorIndex": "1",
+        "ValidatorPubKey": "8e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0"
+      }
+    },
+    "QBFTController": null,
+    "BeaconNetwork": "now_test_network",
+    "RunnerRoleType": 8
+  },
+  "BySlot": {
+    "8000012": {
+      "BaseRunner": {
+        "State": {
+          "PreConsensusContainer": {
+            "Signatures": {
+              "1": {
+                "6ce7416ed668bbed8a045289d576a3e5fda1d76567a659563c0a3ec95d474014": {
+                  "1": "hfJ6vVbMuWvdluV8S9Sdsf81q5h33PK8ebobsQ0WloTWz/669GOax3LYy2GPxD83EofDu7sfR4HyNFGxT+xuHU/d4Pcri9CLvzvmpAJ2zyTwvasiE4f8WPJT7UuswqtQ",
+                  "2": "i3+YTBSnQch8gLrMENgCxD1YDx68PZaRjJhaTo3l8u7EV8al3+/ocnHiomyGiLIND7nRihd04I+E6qajNrpKY+KE0jrUnUG2/2399ktZYXMF9zZio7BGt5xoqqoMVOft",
+                  "3": "hqU11pjFuEyNeW8dS5CmuyL0d/gP66XWKchYFvY0glcZResnu0NHHX3HxGfa/DLIFvkReVr46WxqEeT55LDXRTTS0+wx3UH9ZpmI9p4yYe+GRgKph6Dw4rVNHNdYf0Uv",
+                  "4": "s+tNQ3o2FdPu6Lh3WGpRHpjy3+yRaSoMwOsq/wgcAsS5PsQe3JlfiYvgt4YWbyHqCufn2LHMRmLnnRc1svdR0Dr3YtzRqKmPQPq3I5ss7QAqHX4ZFSAYXC4B/G732vuG",
+                  "5": "hpgFqUlyN72Hq0G5uDY2f9EZbgrMEQ7Wu+QKAmMkN4mW8pkTmyyJr7zFIR4fx9IJC13l3VyePL+HqiVBmfoFrClFCPfXuplVE7Y588n2XJAtm+viElqERn/JUwKGCQp6"
+                }
+              }
+            },
+            "Quorum": 5
+          },
+          "PostConsensusContainer": {
+            "Signatures": {},
+            "Quorum": 5
+          },
+          "RunningInstance": null,
+          "DecidedValue": null,
+          "Finished": true,
+          "ValidatorDuty": {
+            "Type": 8,
+            "PubKey": "0x8e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0",
+            "Slot": "8000012",
+            "ValidatorIndex": "1",
+            "CommitteeIndex": 0,
+            "CommitteeLength": 0,
+            "CommitteesAtSlot": 0,
+            "ValidatorCommitteeIndex": 0,
+            "ValidatorSyncCommitteeIndices": null
+          }
+        },
+        "Share": {
+          "1": {
+            "Committee": [
+              {
+                "SharePubKey": "pgeB9Ugap70IWdx7qiW7a/5Sui+4l3+5o8E9G7Jwft5FpQ//kRMQ8JHjF1CS3Ayd",
+                "Signer": 1
+              },
+              {
+                "SharePubKey": "jXMElrInKT59Ivf870VECBSYqoRdTtqhs7Or/D+Qc2MY93LkXDd6Gk5EPv2tvwkR",
+                "Signer": 2
+              },
+              {
+                "SharePubKey": "rkjWpS2fbSz6YIt7WZh1uz/Ta5PIUobPIHtkeGBU4ThuB7FiNUTE5z1OvVd59zb/",
+                "Signer": 3
+              },
+              {
+                "SharePubKey": "uUAZ/1poWAPUaMIEoLiaOBdsfoYOi0UyOIzBZ2ubkkhvnlx1KQMnNYKACivwHB95",
+                "Signer": 4
+              },
+              {
+                "SharePubKey": "goikQONEw8kSjkdq2ejAonhyRiZEYfKJ29AhfksG45MjLCSCYKjtp3Uv7sPcgXpE",
+                "Signer": 5
+              },
+              {
+                "SharePubKey": "t7peJG6pEiaHaGK5C1xgtZyEv5P6Hbncm4LXr/0rielwAtcEC2obSlUbuBKcfEQH",
+                "Signer": 6
+              },
+              {
+                "SharePubKey": "lEKsE9YbFjwNewZRv5c/1jTXFaGJudKyyBP47EoWVsDtEmsINEmYmBbObebc/x6Y",
+                "Signer": 7
+              }
+            ],
+            "DomainType": [
+              0,
+              0,
+              3,
+              1
+            ],
+            "FeeRecipientAddress": "535953b5a6040074948cf185eaa7d2abbd66808f",
+            "Graffiti": "AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+            "SharePubKey": "pgeB9Ugap70IWdx7qiW7a/5Sui+4l3+5o8E9G7Jwft5FpQ//kRMQ8JHjF1CS3Ayd",
+            "ValidatorIndex": "1",
+            "ValidatorPubKey": "8e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0"
+          }
+        },
+        "QBFTController": null,
+        "BeaconNetwork": "now_test_network",
+        "RunnerRoleType": 8
+      },
+      "ProposerPreferences": {
+        "dependent_root": "0xde9e4de100000000000000000000000000000000000000000000000000000000",
+        "proposal_slot": "8000012",
+        "validator_index": "1",
+        "fee_recipient": "0x535953b5a6040074948cf185eaa7d2abbd66808f",
+        "target_gas_limit": "36000000"
+      },
+      "BuilderRequestAuths": null
+    }
+  },
+  "PendingPartials": {
+    "8000012": [
+      {
+        "Type": 8,
+        "Slot": "8000012",
+        "Messages": [
+          {
+            "PartialSignature": "85f27abd56ccb96bdd96e57c4bd49db1ff35ab9877dcf2bc79ba1bb10d169684d6cffebaf4639ac772d8cb618fc43f371287c3bbbb1f4781f23451b14fec6e1d4fdde0f72b8bd08bbf3be6a40276cf24f0bdab221387fc58f253ed4bacc2ab50",
+            "Signer": 1,
+            "SigningRoot": "6ce7416ed668bbed8a045289d576a3e5fda1d76567a659563c0a3ec95d474014",
+            "ValidatorIndex": "1"
+          }
+        ]
+      },
+      {
+        "Type": 8,
+        "Slot": "8000012",
+        "Messages": [
+          {
+            "PartialSignature": "8b7f984c14a741c87c80bacc10d802c43d580f1ebc3d96918c985a4e8de5f2eec457c6a5dfefe87271e2a26c8688b20d0fb9d18a1774e08f84eaa6a336ba4a63e284d23ad49d41b6ff6dfdf64b59617305f73662a3b046b79c68aaaa0c54e7ed",
+            "Signer": 2,
+            "SigningRoot": "6ce7416ed668bbed8a045289d576a3e5fda1d76567a659563c0a3ec95d474014",
+            "ValidatorIndex": "1"
+          }
+        ]
+      },
+      {
+        "Type": 8,
+        "Slot": "8000012",
+        "Messages": [
+          {
+            "PartialSignature": "86a535d698c5b84c8d796f1d4b90a6bb22f477f80feba5d629c85816f63482571945eb27bb43471d7dc7c467dafc32c816f911795af8e96c6a11e4f9e4b0d74534d2d3ec31dd41fd669988f69e3261ef864602a987a0f0e2b54d1cd7587f452f",
+            "Signer": 3,
+            "SigningRoot": "6ce7416ed668bbed8a045289d576a3e5fda1d76567a659563c0a3ec95d474014",
+            "ValidatorIndex": "1"
+          }
+        ]
+      },
+      {
+        "Type": 8,
+        "Slot": "8000012",
+        "Messages": [
+          {
+            "PartialSignature": "b3eb4d437a3615d3eee8b877586a511e98f2dfec91692a0cc0eb2aff081c02c4b93ec41edc995f898be0b786166f21ea0ae7e7d8b1cc4662e79d1735b2f751d03af762dcd1a8a98f40fab7239b2ced002a1d7e191520185c2e01fc6ef7dafb86",
+            "Signer": 4,
+            "SigningRoot": "6ce7416ed668bbed8a045289d576a3e5fda1d76567a659563c0a3ec95d474014",
+            "ValidatorIndex": "1"
+          }
+        ]
+      },
+      {
+        "Type": 8,
+        "Slot": "8000012",
+        "Messages": [
+          {
+            "PartialSignature": "869805a9497237bd87ab41b9b836367fd1196e0acc110ed6bbe40a026324378996f299139b2c89afbcc5211e1fc7d2090b5de5dd5c9e3cbf87aa254199fa05ac294508f7d7ba995513b639f3c9f65c902d9bebe2125a84467fc9530286090a7a",
+            "Signer": 5,
+            "SigningRoot": "6ce7416ed668bbed8a045289d576a3e5fda1d76567a659563c0a3ec95d474014",
+            "ValidatorIndex": "1"
+          }
+        ]
+      }
+    ]
+  },
+  "BuilderEntries": null
+}
