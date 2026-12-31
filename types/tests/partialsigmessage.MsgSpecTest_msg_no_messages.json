@@ -5,11 +5,11 @@
   "Messages": [
     {
       "Type": 0,
-      "Slot": "12",
+      "Slot": "8000012",
       "Messages": []
     }
   ],
   "EncodedMessages": null,
   "ExpectedRoots": null,
-  "ExpectedErrorCode": 19
+  "ExpectedErrorCode": 21
 }
