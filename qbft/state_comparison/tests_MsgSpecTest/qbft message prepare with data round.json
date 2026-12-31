@@ -1,0 +1,24 @@
+{
+  "Name": "prepare with data round",
+  "Type": "QBFT message validation: testing message encoding, decoding, and structural integrity",
+  "Documentation": "Test that a prepare message carrying a prepared round (DataRound) passes message validation: only a commit must not carry one.",
+  "Messages": [
+    {
+      "Signatures": [
+        "XX/o4xWCL7FNxi5mgU0Fm/NoTAJ57CtHngX/L2MdajfyZ//+cV+8xR8XBWD35ACDhq0Pvyc53/FjPZPpix1HLkCAg8NtzU5w1q3AJOlEBdaLLkBBvCKfKmZo2pDdyctVuom9e42q2HiOql+tANO84cfd+7JdqxGJtWye61YwXVYqG1UuAiHRbvc6xIdW8iRnwgCUPCqM9QqyKZCdhBMRqmiSXBtE2oICBTJA6+kK3H3K7gs80iX378wm59uccLcgi9ikBpMtTYaTbF7LBmxyuFoD5j8iB1XAAEugbLJCBVML8mGnnxtUYkYNVrZnvt6jHNKWDeWLI6UgP5D/jX20Kw=="
+      ],
+      "OperatorIDs": [
+        1
+      ],
+      "SSVMessage": {
+        "MsgType": 0,
+        "MsgID": "0102030400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "Data": "AQAAAAAAAAAAAAAAAAAAAAEAAAAAAAAATAAAAHO/vTMRyAd8WcEWytODvoodlYzGLGnYXcuGxHls6t+GAQAAAAAAAACEAAAAhAAAAAECAwQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+      },
+      "FullData": null
+    }
+  ],
+  "EncodedMessages": null,
+  "ExpectedRoots": null,
+  "ExpectedErrorCode": 0
+}
