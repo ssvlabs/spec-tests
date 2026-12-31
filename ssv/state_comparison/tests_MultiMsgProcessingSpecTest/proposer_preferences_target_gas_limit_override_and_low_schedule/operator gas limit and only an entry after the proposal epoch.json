@@ -1,0 +1,171 @@
+{
+  "BaseRunner": {
+    "State": null,
+    "Share": {
+      "1": {
+        "Committee": [
+          {
+            "SharePubKey": "l9lKgR1kSTYFKp0tSs1kcYl0z2eNvv0mcyTI6fjnA0pKa32HeeJ6AZU4w8Qlw+Xn",
+            "Signer": 1
+          },
+          {
+            "SharePubKey": "przr4wl9dBcbQMcSoDHOsDcds9PEAs8s5pG5Eg87q3XU1W36DzdZFUSZm/GMU1Pt",
+            "Signer": 2
+          },
+          {
+            "SharePubKey": "gJDgt2ZqRezF1O90GKyZ8J5sskQCn+pqCn/Mvp7gi8U53g36Zr5rq8hJPdmd0amN",
+            "Signer": 3
+          },
+          {
+            "SharePubKey": "p8CidrcKXuM5XH1tJlXtYFKKolLU0h7KX8xSI+UMxCvRaLKAq3q1MXNU3d/PPfnk",
+            "Signer": 4
+          }
+        ],
+        "DomainType": [
+          0,
+          0,
+          3,
+          1
+        ],
+        "FeeRecipientAddress": "535953b5a6040074948cf185eaa7d2abbd66808f",
+        "Graffiti": "AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+        "SharePubKey": "l9lKgR1kSTYFKp0tSs1kcYl0z2eNvv0mcyTI6fjnA0pKa32HeeJ6AZU4w8Qlw+Xn",
+        "ValidatorIndex": "1",
+        "ValidatorPubKey": "8e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0"
+      }
+    },
+    "QBFTController": null,
+    "BeaconNetwork": "now_test_network",
+    "RunnerRoleType": 8
+  },
+  "BySlot": {
+    "8000012": {
+      "BaseRunner": {
+        "State": {
+          "PreConsensusContainer": {
+            "Signatures": {
+              "1": {
+                "c8b21fdcb8e0bc771c8dd5c414c6489b920b391b51fc7ec80a457ab4d3cf4f42": {
+                  "1": "jJD93jcr4mddAYiDidD9Nh02mKNpsVYCPiGL35zXuFRIM89EEtxOA1AJ+D7CYJnUC91uFIP/gIknsX7lMtzknKDbHmUaqxubwTVUwpLu1B0OKNwNXZu2NoOuF9iDsGS6",
+                  "2": "jReqebmS7zgf3Phc5aRM1gQqywvckeE4NxEr+cToZNgL3ToupgopSV/3KKFkVxeYD+sNYeBJ80gfzMbCRz9bNmlB2V8kdTfVWbcoO+J8pfBTDP4WByk44PaADUbXRVf2",
+                  "3": "r9CZ/7PEBD3tH4KlyfRaUDxwxaizzawfu+J415lxMC7DPgYacT3Lph5YinhN3qtiEGvNsAu0YLxPsC6wjkgBt13KDBuQkueQKildQuMYJvcrTUCeUtfNtAA71LD1UkQ9"
+                }
+              }
+            },
+            "Quorum": 3
+          },
+          "PostConsensusContainer": {
+            "Signatures": {},
+            "Quorum": 3
+          },
+          "RunningInstance": null,
+          "DecidedValue": null,
+          "Finished": true,
+          "ValidatorDuty": {
+            "Type": 8,
+            "PubKey": "0x8e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0",
+            "Slot": "8000012",
+            "ValidatorIndex": "1",
+            "CommitteeIndex": 0,
+            "CommitteeLength": 0,
+            "CommitteesAtSlot": 0,
+            "ValidatorCommitteeIndex": 0,
+            "ValidatorSyncCommitteeIndices": null
+          }
+        },
+        "Share": {
+          "1": {
+            "Committee": [
+              {
+                "SharePubKey": "l9lKgR1kSTYFKp0tSs1kcYl0z2eNvv0mcyTI6fjnA0pKa32HeeJ6AZU4w8Qlw+Xn",
+                "Signer": 1
+              },
+              {
+                "SharePubKey": "przr4wl9dBcbQMcSoDHOsDcds9PEAs8s5pG5Eg87q3XU1W36DzdZFUSZm/GMU1Pt",
+                "Signer": 2
+              },
+              {
+                "SharePubKey": "gJDgt2ZqRezF1O90GKyZ8J5sskQCn+pqCn/Mvp7gi8U53g36Zr5rq8hJPdmd0amN",
+                "Signer": 3
+              },
+              {
+                "SharePubKey": "p8CidrcKXuM5XH1tJlXtYFKKolLU0h7KX8xSI+UMxCvRaLKAq3q1MXNU3d/PPfnk",
+                "Signer": 4
+              }
+            ],
+            "DomainType": [
+              0,
+              0,
+              3,
+              1
+            ],
+            "FeeRecipientAddress": "535953b5a6040074948cf185eaa7d2abbd66808f",
+            "Graffiti": "AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+            "SharePubKey": "l9lKgR1kSTYFKp0tSs1kcYl0z2eNvv0mcyTI6fjnA0pKa32HeeJ6AZU4w8Qlw+Xn",
+            "ValidatorIndex": "1",
+            "ValidatorPubKey": "8e80066551a81b318258709edaf7dd1f63cd686a0e4db8b29bbb7acfe65608677af5a527d9448ee47835485e02b50bc0"
+          }
+        },
+        "QBFTController": null,
+        "BeaconNetwork": "now_test_network",
+        "RunnerRoleType": 8
+      },
+      "ProposerPreferences": {
+        "dependent_root": "0xde9e4de100000000000000000000000000000000000000000000000000000000",
+        "proposal_slot": "8000012",
+        "validator_index": "1",
+        "fee_recipient": "0x535953b5a6040074948cf185eaa7d2abbd66808f",
+        "target_gas_limit": "40000000"
+      },
+      "BuilderRequestAuths": null
+    }
+  },
+  "PendingPartials": {
+    "8000012": [
+      {
+        "Type": 8,
+        "Slot": "8000012",
+        "Messages": [
+          {
+            "PartialSignature": "8c90fdde372be2675d01888389d0fd361d3698a369b156023e218bdf9cd7b8544833cf4412dc4e035009f83ec26099d40bdd6e1483ff808927b17ee532dce49ca0db1e651aab1b9bc13554c292eed41d0e28dc0d5d9bb63683ae17d883b064ba",
+            "Signer": 1,
+            "SigningRoot": "c8b21fdcb8e0bc771c8dd5c414c6489b920b391b51fc7ec80a457ab4d3cf4f42",
+            "ValidatorIndex": "1"
+          }
+        ]
+      },
+      {
+        "Type": 8,
+        "Slot": "8000012",
+        "Messages": [
+          {
+            "PartialSignature": "8d17aa79b992ef381fdcf85ce5a44cd6042acb0bdc91e13837112bf9c4e864d80bdd3a2ea60a29495ff728a1645717980feb0d61e049f3481fccc6c2473f5b366941d95f247537d559b7283be27ca5f0530cfe16072938e0f6800d46d74557f6",
+            "Signer": 2,
+            "SigningRoot": "c8b21fdcb8e0bc771c8dd5c414c6489b920b391b51fc7ec80a457ab4d3cf4f42",
+            "ValidatorIndex": "1"
+          }
+        ]
+      },
+      {
+        "Type": 8,
+        "Slot": "8000012",
+        "Messages": [
+          {
+            "PartialSignature": "afd099ffb3c4043ded1f82a5c9f45a503c70c5a8b3cdac1fbbe278d79971302ec33e061a713dcba61e588a784ddeab62106bcdb00bb460bc4fb02eb08e4801b75dca0c1b9092e7902a295d42e31826f72b4d409e52d7cdb4003bd4b0f552443d",
+            "Signer": 3,
+            "SigningRoot": "c8b21fdcb8e0bc771c8dd5c414c6489b920b391b51fc7ec80a457ab4d3cf4f42",
+            "ValidatorIndex": "1"
+          }
+        ]
+      }
+    ]
+  },
+  "BuilderEntries": null,
+  "GasLimit": 40000000,
+  "GasLimitSchedule": [
+    {
+      "Epoch": "250001",
+      "GasLimit": 200000000
+    }
+  ]
+}
